@@ -1,6 +1,6 @@
-package myPackage.server;
+package mypackage.server;
 
-import myPackage.client.GreetingService;
+import mypackage.client.GreetingService;
 import com.google.gwt.user.server.rpc.RemoteServiceServlet;
 
 /**

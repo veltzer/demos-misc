@@ -1,4 +1,4 @@
-package myPackage.client;
+package mypackage.client;
 
 import com.google.gwt.core.client.EntryPoint;
 import com.google.gwt.core.client.GWT;
