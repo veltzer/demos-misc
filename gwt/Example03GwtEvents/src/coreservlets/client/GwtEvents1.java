@@ -4,8 +4,8 @@ import com.google.gwt.core.client.*;
 import com.google.gwt.user.client.ui.*;
 
 public class GwtEvents1 implements EntryPoint {
-  private TextBox textfield;
   public HTML resultArea;
+  private TextBox textfield;
   
   @Override
   public void onModuleLoad() {

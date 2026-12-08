@@ -29,14 +29,14 @@ public class RandomNumber implements Serializable {
   }
   
   public double getRange() {
-    return (range);
+    return range;
   }
   
   public double getValue() {
-    return (value);
+    return value;
   }
 
   public boolean isRangeLegal() {
-    return (isRangeLegal);
+    return isRangeLegal;
   }
 }

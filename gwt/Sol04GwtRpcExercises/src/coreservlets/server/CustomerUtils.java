@@ -26,8 +26,10 @@ public final class CustomerUtils {
         new Customer("a1241", "Tim", "Berners-Lee", 4.04));
   }
   
+  private CustomerUtils() {} // Non-instantiatable class
+  
   public static Map<String,Customer> getSampleCustomers() {
-    return(sampleCustomers);
+    return sampleCustomers;
   }
   
   /** Given an id, returns either the corresponding Customer
@@ -39,7 +41,7 @@ public final class CustomerUtils {
     if (id == null) {
       id = "unknown";
     }
-    return(sampleCustomers.get(id.toLowerCase()));
+    return sampleCustomers.get(id.toLowerCase());
   }
   
   /** Given an id, returns either the corresponding Customer
@@ -53,7 +55,7 @@ public final class CustomerUtils {
     if (customer == null) {
       customer = new Customer(id, unknown, unknown, 0);
     }
-    return(customer);
+    return customer;
   }
   
   /** Given a first name and a last name, returns either
@@ -68,10 +70,10 @@ public final class CustomerUtils {
     for(Customer c: customers) {
       if((c.getFirstName().equalsIgnoreCase(firstName)) &&
          (c.getLastName().equalsIgnoreCase(lastName))) {
-        return(c);
+        return c;
       }
     }
-    return(null);
+    return null;
   }
   
   /** Returns the customer with the highest balance. */
@@ -86,7 +88,7 @@ public final class CustomerUtils {
         richestCustomer = c;
       }
     }
-    return(richestCustomer);
+    return richestCustomer;
   }
   
   /** Returns the TWO customers with the highest balances. */
@@ -111,8 +113,6 @@ public final class CustomerUtils {
       }
     }
     Customer[] twoRichest = {firstCustomer, secondCustomer};
-    return(twoRichest);
+    return twoRichest;
   }
-  
-  private CustomerUtils() {} // Non-instantiatable class
 }

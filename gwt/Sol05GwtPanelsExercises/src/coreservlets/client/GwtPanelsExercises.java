@@ -45,7 +45,7 @@ public class GwtPanelsExercises implements EntryPoint {
     String listText = 
       "<ul><li>Foo</li><li>Bar</li><li>Baz</li></ul>";
     hPanel.add(new HTML(listText));
-    return(hPanel);
+    return hPanel;
   }
   
   private void addTabPanel3() {
@@ -69,7 +69,7 @@ public class GwtPanelsExercises implements EntryPoint {
     String listText = 
       "<ul><li>Foo</li><li>Bar</li><li>Baz</li></ul>";
     hPanel.add(new HTML(listText));
-    return(hPanel);
+    return hPanel;
   }
   
   private VerticalPanel makeVerticalPanel(int numButtons) {
@@ -78,7 +78,7 @@ public class GwtPanelsExercises implements EntryPoint {
     for (int i=1; i <= numButtons; i++) {
       vPanel.add(new Button("Button " + i));
     }
-    return(vPanel);
+    return vPanel;
   }
   
   private void addGrid() {  // Class is Grid, not GridPanel

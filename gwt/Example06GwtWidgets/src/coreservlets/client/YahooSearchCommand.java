@@ -9,6 +9,6 @@ public class YahooSearchCommand extends SearchCommand {
   
   @Override
   public String getBaseUrl() {
-    return("http://search.yahoo.com/search?p=");
+    return "http://search.yahoo.com/search?p=";
   }
 }

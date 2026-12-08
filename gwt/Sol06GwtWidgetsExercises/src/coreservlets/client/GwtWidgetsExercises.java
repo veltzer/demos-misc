@@ -42,7 +42,7 @@ public class GwtWidgetsExercises implements EntryPoint {
     String listText = 
       "<ul><li>Foo</li><li>Bar</li><li>Baz</li></ul>";
     hPanel.add(new HTML(listText));
-    return(hPanel);
+    return hPanel;
   }
   
   private VerticalPanel makeVerticalButtonPanel(int numButtons) {
@@ -51,7 +51,7 @@ public class GwtWidgetsExercises implements EntryPoint {
     for (int i=1; i <= numButtons; i++) {
       vPanel.add(new Button("Button " + i));
     }
-    return(vPanel);
+    return vPanel;
   }
   
   private void addDatePanel() {

@@ -9,7 +9,7 @@ public class DataServiceImpl extends RemoteServiceServlet
   public String getButton1Data() {
     String result = 
       String.format("Number: %.2f", Math.random()*10);
-    return(result);
+    return result;
   } 
   
   public String[] getButton2Data() {
@@ -18,10 +18,10 @@ public class DataServiceImpl extends RemoteServiceServlet
         String.format("%.2f", Math.random() * 10),
         String.format("%.2f", Math.random() * 100),
         String.format("%.2f", Math.random() * 1000) };
-    return(results);
+    return results;
   }
   
   public RandomNumber getButton3Data(String rangeString) {
-    return(new RandomNumber(rangeString));
+    return new RandomNumber(rangeString);
   } 
 }

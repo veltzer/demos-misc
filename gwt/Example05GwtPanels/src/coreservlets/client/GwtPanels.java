@@ -32,7 +32,7 @@ public class GwtPanels implements EntryPoint {
     for (int i=1; i <= numButtons; i++) {
       hPanel.add(new Button("Button " + i));
     }
-    return(hPanel);
+    return hPanel;
   }
   
   private void addVerticalPanel() {
@@ -50,7 +50,7 @@ public class GwtPanels implements EntryPoint {
     for (int i=1; i <= numButtons; i++) {
       vPanel.add(new Button("Button " + i));
     }
-    return(vPanel);
+    return vPanel;
   }
   
   private void addTabPanel() {
@@ -110,14 +110,14 @@ public class GwtPanels implements EntryPoint {
       "get scrollbars without needing an IFRAME.</p>" + 
       "<p>Random text so that scrollbars are needed. " +
       getRandomText();
-    return(text);
+    return text;
   }
   
   private String getRandomText() {
     String text =
       "Blah, blah, blah, blah, blah, blah, blah. " +
       "Yadda, yadda, yadda, yadda, yadda, yadda. ";
-    return(text + text + text + text + text + text + text);
+    return text + text + text + text + text + text + text;
   }
   
   private void addGrid() {  // Class is Grid, not GridPanel
@@ -150,7 +150,7 @@ private void addHorizontalSplitPanel() {
       "Drag the splitter and the text " +
       "will be rearranged.</b></p>" +
       "<p>" + getRandomText() + "</p>";
-    return(text);
+    return text;
   }
   
 @SuppressWarnings("deprecation")

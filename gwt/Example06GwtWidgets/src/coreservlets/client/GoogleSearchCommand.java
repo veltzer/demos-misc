@@ -9,6 +9,6 @@ public class GoogleSearchCommand extends SearchCommand {
   
   @Override
   public String getBaseUrl() {
-    return("http://www.google.com/search?q=");
+    return "http://www.google.com/search?q=";
   }
 }

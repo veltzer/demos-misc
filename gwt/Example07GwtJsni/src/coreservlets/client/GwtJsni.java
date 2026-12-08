@@ -47,7 +47,7 @@ public class GwtJsni implements EntryPoint {
   }-*/;
   
   private double randomTime(double n) {
-    return(Math.random() * n);
+    return Math.random() * n;
   }
   
   private void alert2(String text) {

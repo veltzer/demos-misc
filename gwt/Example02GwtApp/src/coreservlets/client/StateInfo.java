@@ -1,22 +1,6 @@
 package coreservlets.client;
 
 public class StateInfo {
-  private String stateName;
-  private String[] cities;
-
-  public StateInfo(String stateName, String[] cities) {
-    this.stateName = stateName;
-    this.cities = cities;
-  }
-  
-  public String getStateName() {
-    return(stateName);
-  }
-  
-  public String[] getCities() {
-    return(cities);
-  }
-  
   private static String[] mdCities =
     {"Baltimore", "Frederick","Gaithersburg","Rockville"};
   private static String[] vaCities =
@@ -34,19 +18,35 @@ public class StateInfo {
       new StateInfo("New Jersey", njCities),
       new StateInfo("New York", nyCities) 
     };
+  
+  private String stateName;
+  private String[] cities;
+
+  public StateInfo(String stateName, String[] cities) {
+    this.stateName = stateName;
+    this.cities = cities;
+  }
+  
+  public String getStateName() {
+    return stateName;
+  }
+  
+  public String[] getCities() {
+    return cities;
+  }
 
   public static StateInfo[] getNearbyStates() {
-    return(nearbyStates);
+    return nearbyStates;
   }
   
   public static String[] findCities(StateInfo[] states, 
                                     String stateName) {
     for(StateInfo state: states) {
       if(state.getStateName().equals(stateName)) {
-        return(state.getCities());
+        return state.getCities();
       }
     }
     String[] unknown = {"Unknown state"};
-    return(unknown);
+    return unknown;
   }
 }

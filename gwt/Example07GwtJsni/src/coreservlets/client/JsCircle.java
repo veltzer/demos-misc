@@ -15,7 +15,7 @@ public class JsCircle extends JavaScriptObject implements Circle {
   }-*/;
   
   public final double getArea() {
-    return(Math.PI * Math.pow(getRadius(), 2));
+    return Math.PI * Math.pow(getRadius(), 2);
   }
   
   // GWT 2.0 supports many Java 6 constructs,
@@ -26,6 +26,6 @@ public class JsCircle extends JavaScriptObject implements Circle {
     String info =
       "Radius=" + getRadius() + ", " +
       "Area=" + getArea();
-    return(info);
+    return info;
   }
 }

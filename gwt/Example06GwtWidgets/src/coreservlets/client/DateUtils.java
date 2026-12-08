@@ -3,6 +3,8 @@ package coreservlets.client;
 import java.util.*;
 
 public final class DateUtils {
+  private DateUtils() {} // Uninstantiable class
+  
   @SuppressWarnings("deprecation") // Cannot avoid this in GWT since 
                                    // Calendar is not supported
   public static Date datePlusWeek(Date oldDate) {
@@ -13,9 +15,7 @@ public final class DateUtils {
                oldDate.getHours(),
                oldDate.getMinutes(),
                oldDate.getSeconds());
-    return(newDate);
+    return newDate;
   }
-  
-  private DateUtils() {} // Uninstantiable class
 
 }

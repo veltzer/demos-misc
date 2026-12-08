@@ -21,7 +21,7 @@ public class Customer implements Serializable {
   }
   
   public String getCustomerID() {
-    return (customerID);
+    return customerID;
   }
   
   public void setCustomerID(String customerID) {
@@ -29,7 +29,7 @@ public class Customer implements Serializable {
   }
   
   public String getFirstName() {
-    return (firstName);
+    return firstName;
   }
   
   public void setFirstName(String firstName) {
@@ -37,7 +37,7 @@ public class Customer implements Serializable {
   }
   
   public String getLastName() {
-    return (lastName);
+    return lastName;
   }
   
   public void setLastName(String lastName) {
@@ -45,7 +45,7 @@ public class Customer implements Serializable {
   }
   
   public double getBalance() {
-    return (balance);
+    return balance;
   }
   
   public void setBalance(double balance) {
@@ -55,6 +55,6 @@ public class Customer implements Serializable {
   // GWT does not support String.format
   
   public String getFormattedBalance() {
-    return("Balance: " + balance);
+    return "Balance: " + balance;
   }
 }

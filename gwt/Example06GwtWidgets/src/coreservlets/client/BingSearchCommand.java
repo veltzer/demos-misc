@@ -9,6 +9,6 @@ public class BingSearchCommand extends SearchCommand {
   
   @Override
   public String getBaseUrl() {
-    return("http://www.bing.com/search?q=");
+    return "http://www.bing.com/search?q=";
   }
 }

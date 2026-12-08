@@ -14,11 +14,11 @@ public class ResultUtils {
       makeBullet("Last name", c.getLastName()) +
       makeBullet("Balance", c.getFormattedBalance()) +
       "</ul>";
-    return(list);
+    return list;
   }
   
   private static String makeBullet(String prompt, 
                                    String value) {
-    return("<li>" + prompt + ": " + value + "</li>");
+    return "<li>" + prompt + ": " + value + "</li>";
   }
 }
