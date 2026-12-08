@@ -3,7 +3,7 @@ package coreservlets.server;
 import coreservlets.client.*;
 import java.util.*;
 
-public class CustomerUtils {
+public final class CustomerUtils {
   private static Map<String,Customer> sampleCustomers;
   
   static {

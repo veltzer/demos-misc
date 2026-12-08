@@ -8,7 +8,9 @@ import com.google.gwt.user.client.rpc.*;
 
 public class GwtRpc implements EntryPoint {
   private DataServiceAsync serviceProxy;
-  private HTML label1, label2, label3;
+  private HTML label1;
+  private HTML label2;
+  private HTML label3;
   private TextBox rangeBox;
 
   public void onModuleLoad() {  // Main entry point

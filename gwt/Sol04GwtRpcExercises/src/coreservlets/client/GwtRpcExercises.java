@@ -9,8 +9,12 @@ import java.util.*;
 
 public class GwtRpcExercises implements EntryPoint {
   private DataServiceAsync serviceProxy;
-  private HTML label1, label2, label3;
-  private TextBox num1, num2, idBox;
+  private HTML label1;
+  private HTML label2;
+  private HTML label3;
+  private TextBox num1;
+  private TextBox num2;
+  private TextBox idBox;
 
   public void onModuleLoad() {  // Main entry point
     serviceProxy = GWT.create(DataService.class);

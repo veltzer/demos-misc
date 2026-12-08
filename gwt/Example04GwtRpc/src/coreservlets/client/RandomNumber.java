@@ -12,7 +12,9 @@ public class RandomNumber implements Serializable {
     try {
       range = Double.parseDouble(rangeString);
       isRangeLegal = true;
-    } catch(NumberFormatException nfe) {}
+    } catch(NumberFormatException nfe) {
+      isRangeLegal = false;
+    }
     if (range <= 0) {
       range = 1.0;
       isRangeLegal = false;

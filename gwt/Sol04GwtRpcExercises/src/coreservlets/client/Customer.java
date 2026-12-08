@@ -3,7 +3,9 @@ import java.io.*;
 
 @SuppressWarnings("serial")
 public class Customer implements Serializable {
-  private String customerID, firstName, lastName;
+  private String customerID;
+  private String firstName;
+  private String lastName;
   private double balance;
   
   public Customer(String customerID, String firstName, 

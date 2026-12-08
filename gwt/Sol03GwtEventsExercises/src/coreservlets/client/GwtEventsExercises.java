@@ -57,7 +57,8 @@ public class GwtEventsExercises implements EntryPoint {
   
   private class SumHandler implements KeyUpHandler {
     private HTML resultRegion;
-    private TextBox num1Field, num2Field;
+    private TextBox num1Field;
+    private TextBox num2Field;
     
     public SumHandler(TextBox num1Field, TextBox num2Field,
                       HTML resultRegion) {

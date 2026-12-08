@@ -57,7 +57,8 @@ public class GwtApp1 implements EntryPoint {
   }
   
   private class StateHandler implements ChangeHandler {
-    private ListBox stateList, cityList;
+    private ListBox stateList;
+    private ListBox cityList;
     
     public StateHandler(ListBox stateList, ListBox cityList) {
       this.stateList = stateList;
